@@ -1,7 +1,7 @@
 {
   "generatorVersion": 3,
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T08:22:33.450663+05:30",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T08:55:34.370802+05:30",
   "timezone": "Asia/Kolkata",
   "questionCount": 60,
   "breakdown": {
@@ -12,1022 +12,1022 @@
   "description": "60 original exam-style Mathematics and Reasoning MCQs, freshly parameterised for today's date. These are not verified PYQs or current-affairs fact questions.",
   "questions": [
     {
-      "id": "daily-20261209-001",
-      "date": "2026-12-09",
+      "id": "daily-20261210-001",
+      "date": "2026-12-10",
       "topic": "Mathematics",
       "skill": "Percentages",
-      "question": "Find 40% of 3100.",
+      "question": "Find 35% of 7200.",
       "options": [
-        "1440",
-        "1240",
-        "1140",
-        "1340"
-      ],
-      "answer": 1,
-      "explanation": "40% of 3100 = 40/100 × 3100 = 1240.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-002",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Percentages",
-      "question": "Find 50% of 10600.",
-      "options": [
-        "5400",
-        "5300",
-        "5200",
-        "5500"
-      ],
-      "answer": 1,
-      "explanation": "50% of 10600 = 50/100 × 10600 = 5300.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-003",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Percentages",
-      "question": "Find 75% of 13400.",
-      "options": [
-        "10150",
-        "10250",
-        "10050",
-        "9950"
-      ],
-      "answer": 2,
-      "explanation": "75% of 13400 = 75/100 × 13400 = 10050.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-004",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Percentages",
-      "question": "Find 40% of 6100.",
-      "options": [
-        "2640",
-        "2340",
-        "2540",
-        "2440"
-      ],
-      "answer": 3,
-      "explanation": "40% of 6100 = 40/100 × 6100 = 2440.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-005",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Percentages",
-      "question": "An amount of ₹55600 is increased by 20%. What is the new amount?",
-      "options": [
-        "66820",
-        "66920",
-        "66720",
-        "66620"
-      ],
-      "answer": 2,
-      "explanation": "New amount = 55600 × (100+20)/100 = ₹66720.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-006",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Percentages",
-      "question": "An amount of ₹51500 is increased by 5%. What is the new amount?",
-      "options": [
-        "54275",
-        "54175",
-        "54075",
-        "53975"
-      ],
-      "answer": 2,
-      "explanation": "New amount = 51500 × (100+5)/100 = ₹54075.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-007",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Profit, Loss & Discount",
-      "question": "An item has a marked price of ₹69200 and a 20% discount. Find the selling price.",
-      "options": [
-        "55460",
-        "55260",
-        "55360",
-        "55560"
-      ],
-      "answer": 2,
-      "explanation": "SP = ₹69200 × (100−20)/100 = ₹55360.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-008",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Profit, Loss & Discount",
-      "question": "An item has a marked price of ₹50800 and a 30% discount. Find the selling price.",
-      "options": [
-        "35660",
-        "35760",
-        "35460",
-        "35560"
-      ],
-      "answer": 3,
-      "explanation": "SP = ₹50800 × (100−30)/100 = ₹35560.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-009",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Profit, Loss & Discount",
-      "question": "An item has a marked price of ₹4600 and a 5% discount. Find the selling price.",
-      "options": [
-        "4470",
-        "4270",
-        "4570",
-        "4370"
-      ],
-      "answer": 3,
-      "explanation": "SP = ₹4600 × (100−5)/100 = ₹4370.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-010",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Averages",
-      "question": "Find the average of 45, 56 and 67.",
-      "options": [
-        "66",
-        "56",
-        "76",
-        "46"
-      ],
-      "answer": 1,
-      "explanation": "Average = (45+56+67)/3 = 56.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-011",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Averages",
-      "question": "Find the average of 64, 68 and 72.",
-      "options": [
-        "58",
-        "78",
-        "68",
-        "88"
-      ],
-      "answer": 2,
-      "explanation": "Average = (64+68+72)/3 = 68.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-012",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Ratio & Proportion",
-      "question": "Two numbers are in the ratio 10:7. Their sum is 289. Find the first number.",
-      "options": [
-        "195",
-        "145",
-        "220",
-        "170"
-      ],
-      "answer": 3,
-      "explanation": "One part is 289/(10+7)=17; first = 10×17=170.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-013",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Ratio & Proportion",
-      "question": "Two numbers are in the ratio 12:13. Their sum is 1825. Find the first number.",
-      "options": [
-        "976",
-        "1076",
-        "876",
-        "776"
-      ],
-      "answer": 2,
-      "explanation": "One part is 1825/(12+13)=73; first = 12×73=876.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-014",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Ratio & Proportion",
-      "question": "Two numbers are in the ratio 13:7. Their sum is 820. Find the first number.",
-      "options": [
-        "433",
-        "533",
-        "733",
-        "633"
-      ],
-      "answer": 1,
-      "explanation": "One part is 820/(13+7)=41; first = 13×41=533.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-015",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Simple Interest",
-      "question": "Find the simple interest on ₹69500 at 10% per annum for 3 years.",
-      "options": [
-        "21050",
-        "20750",
-        "20950",
-        "20850"
-      ],
-      "answer": 3,
-      "explanation": "SI = P×R×T/100 = 69500×10×3/100 = ₹20850.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-016",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Simple Interest",
-      "question": "Find the simple interest on ₹72000 at 7% per annum for 4 years.",
-      "options": [
-        "20160",
-        "20260",
-        "20360",
-        "20060"
+        "2520",
+        "2720",
+        "2620",
+        "2420"
       ],
       "answer": 0,
-      "explanation": "SI = P×R×T/100 = 72000×7×4/100 = ₹20160.",
+      "explanation": "35% of 7200 = 35/100 × 7200 = 2520.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-017",
-      "date": "2026-12-09",
+      "id": "daily-20261210-002",
+      "date": "2026-12-10",
       "topic": "Mathematics",
-      "skill": "Simple Interest",
-      "question": "Find the simple interest on ₹96500 at 8% per annum for 6 years.",
+      "skill": "Percentages",
+      "question": "Find 75% of 8600.",
       "options": [
-        "46420",
-        "46220",
-        "46320",
-        "46520"
-      ],
-      "answer": 2,
-      "explanation": "SI = P×R×T/100 = 96500×8×6/100 = ₹46320.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-018",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Algebra",
-      "question": "Solve 11x + 15 = 268. Find x.",
-      "options": [
-        "31",
-        "19",
-        "27",
-        "23"
-      ],
-      "answer": 3,
-      "explanation": "11x = 268−15 = 253; x = 253/11 = 23.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-019",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Algebra",
-      "question": "Solve 10x + 24 = 144. Find x.",
-      "options": [
-        "12",
-        "14",
-        "10",
-        "16"
+        "6450",
+        "6350",
+        "6650",
+        "6550"
       ],
       "answer": 0,
-      "explanation": "10x = 144−24 = 120; x = 120/10 = 12.",
+      "explanation": "75% of 8600 = 75/100 × 8600 = 6450.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-020",
-      "date": "2026-12-09",
+      "id": "daily-20261210-003",
+      "date": "2026-12-10",
       "topic": "Mathematics",
-      "skill": "Algebra",
-      "question": "Solve 3x + 15 = 105. Find x.",
+      "skill": "Percentages",
+      "question": "Find 12% of 9000.",
       "options": [
-        "26",
-        "30",
+        "1080",
+        "980",
+        "1280",
+        "1180"
+      ],
+      "answer": 0,
+      "explanation": "12% of 9000 = 12/100 × 9000 = 1080.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-004",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Percentages",
+      "question": "Find 15% of 6500.",
+      "options": [
+        "1075",
+        "1175",
+        "875",
+        "975"
+      ],
+      "answer": 3,
+      "explanation": "15% of 6500 = 15/100 × 6500 = 975.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-005",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Percentages",
+      "question": "An amount of ₹13500 is increased by 5%. What is the new amount?",
+      "options": [
+        "14275",
+        "14175",
+        "14075",
+        "14375"
+      ],
+      "answer": 1,
+      "explanation": "New amount = 13500 × (100+5)/100 = ₹14175.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-006",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Percentages",
+      "question": "An amount of ₹17200 is increased by 5%. What is the new amount?",
+      "options": [
+        "18060",
+        "18160",
+        "17960",
+        "18260"
+      ],
+      "answer": 0,
+      "explanation": "New amount = 17200 × (100+5)/100 = ₹18060.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-007",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Profit, Loss & Discount",
+      "question": "An item has a marked price of ₹22200 and a 20% discount. Find the selling price.",
+      "options": [
+        "17960",
+        "17660",
+        "17760",
+        "17860"
+      ],
+      "answer": 2,
+      "explanation": "SP = ₹22200 × (100−20)/100 = ₹17760.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-008",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Profit, Loss & Discount",
+      "question": "An item has a marked price of ₹17700 and a 20% discount. Find the selling price.",
+      "options": [
+        "14060",
+        "14160",
+        "14360",
+        "14260"
+      ],
+      "answer": 1,
+      "explanation": "SP = ₹17700 × (100−20)/100 = ₹14160.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-009",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Profit, Loss & Discount",
+      "question": "An item has a marked price of ₹49700 and a 25% discount. Find the selling price.",
+      "options": [
+        "37475",
+        "37275",
+        "37175",
+        "37375"
+      ],
+      "answer": 1,
+      "explanation": "SP = ₹49700 × (100−25)/100 = ₹37275.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-010",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Averages",
+      "question": "Find the average of 35, 44 and 53.",
+      "options": [
         "34",
-        "38"
+        "44",
+        "54",
+        "64"
       ],
       "answer": 1,
-      "explanation": "3x = 105−15 = 90; x = 90/3 = 30.",
+      "explanation": "Average = (35+44+53)/3 = 44.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-021",
-      "date": "2026-12-09",
+      "id": "daily-20261210-011",
+      "date": "2026-12-10",
       "topic": "Mathematics",
-      "skill": "Speed, Time & Distance",
-      "question": "A train travels at 32 km/h for 6 hours. How far does it travel?",
+      "skill": "Averages",
+      "question": "Find the average of 52, 72 and 92.",
       "options": [
-        "217 km",
-        "167 km",
-        "242 km",
-        "192 km"
-      ],
-      "answer": 3,
-      "explanation": "Distance = speed×time = 32×6 = 192 km.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-022",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Speed, Time & Distance",
-      "question": "A train travels at 122 km/h for 6 hours. How far does it travel?",
-      "options": [
-        "632 km",
-        "732 km",
-        "832 km",
-        "932 km"
-      ],
-      "answer": 1,
-      "explanation": "Distance = speed×time = 122×6 = 732 km.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-023",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Mensuration",
-      "question": "Find the area of a rectangle 20 cm long and 9 cm wide.",
-      "options": [
-        "180 cm²",
-        "230 cm²",
-        "155 cm²",
-        "205 cm²"
-      ],
-      "answer": 0,
-      "explanation": "Area = 20×9 = 180 cm².",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-024",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Mensuration",
-      "question": "Find the area of a rectangle 13 cm long and 24 cm wide.",
-      "options": [
-        "362 cm²",
-        "287 cm²",
-        "337 cm²",
-        "312 cm²"
-      ],
-      "answer": 3,
-      "explanation": "Area = 13×24 = 312 cm².",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-025",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Number System",
-      "question": "Find the HCF of 147 and 42.",
-      "options": [
-        "25",
-        "17",
-        "29",
-        "21"
-      ],
-      "answer": 3,
-      "explanation": "HCF(147, 42) = 21 because 7 and 2 are coprime.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-026",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Number System",
-      "question": "Find the HCF of 24 and 156.",
-      "options": [
-        "12",
-        "10",
-        "14",
-        "16"
-      ],
-      "answer": 0,
-      "explanation": "HCF(24, 156) = 12 because 2 and 13 are coprime.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-027",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Number System",
-      "question": "Find the LCM of 22 and 5.",
-      "options": [
-        "120",
-        "100",
-        "110",
-        "130"
-      ],
-      "answer": 2,
-      "explanation": "LCM = 22×5/HCF(22,5) = 110.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-028",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Number System",
-      "question": "Find the LCM of 5 and 17.",
-      "options": [
-        "75",
-        "85",
-        "95",
-        "105"
-      ],
-      "answer": 1,
-      "explanation": "LCM = 5×17/HCF(5,17) = 85.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-029",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Time & Work",
-      "question": "A completes a task in 51 days and B in 102 days. How many days together?",
-      "options": [
-        "34 days",
-        "30 days",
-        "38 days",
-        "42 days"
-      ],
-      "answer": 0,
-      "explanation": "Combined time = (51×102)/(51+102) = 34 days.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-030",
-      "date": "2026-12-09",
-      "topic": "Mathematics",
-      "skill": "Time & Work",
-      "question": "A completes a task in 312 days and B in 624 days. How many days together?",
-      "options": [
-        "233 days",
-        "258 days",
-        "183 days",
-        "208 days"
-      ],
-      "answer": 3,
-      "explanation": "Combined time = (312×624)/(312+624) = 208 days.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-031",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Complete the series: 14, 33, 52, 71, 90, ?",
-      "options": [
-        "109",
-        "99",
-        "129",
-        "119"
-      ],
-      "answer": 0,
-      "explanation": "The common difference is +19; 90+19 = 109.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-032",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Complete the series: 5, 23, 41, 59, 77, ?",
-      "options": [
-        "115",
-        "95",
-        "105",
-        "85"
-      ],
-      "answer": 1,
-      "explanation": "The common difference is +18; 77+18 = 95.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-033",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Complete the series: 89, 94, 99, 104, 109, ?",
-      "options": [
-        "134",
-        "124",
-        "114",
-        "104"
-      ],
-      "answer": 2,
-      "explanation": "The common difference is +5; 109+5 = 114.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-034",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Complete the series: 17, 28, 39, 50, 61, ?",
-      "options": [
+        "82",
         "92",
         "72",
-        "62",
-        "82"
+        "62"
       ],
-      "answer": 1,
-      "explanation": "The common difference is +11; 61+11 = 72.",
+      "answer": 2,
+      "explanation": "Average = (52+72+92)/3 = 72.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-035",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Complete the series: 99, 105, 111, 117, 123, ?",
+      "id": "daily-20261210-012",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Ratio & Proportion",
+      "question": "Two numbers are in the ratio 7:2. Their sum is 891. Find the first number.",
       "options": [
-        "129",
-        "139",
-        "149",
-        "119"
-      ],
-      "answer": 0,
-      "explanation": "The common difference is +6; 123+6 = 129.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-036",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Find the next number: 4225, 4356, 4489, 4624, ?",
-      "options": [
-        "4661",
-        "4761",
-        "4861",
-        "4961"
-      ],
-      "answer": 1,
-      "explanation": "These are squares of consecutive integers 65 to 68. Next is (69)²=4761.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-037",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Find the next number: 4096, 4225, 4356, 4489, ?",
-      "options": [
-        "4624",
-        "4824",
-        "4524",
-        "4724"
-      ],
-      "answer": 0,
-      "explanation": "These are squares of consecutive integers 64 to 67. Next is (68)²=4624.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-038",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "Find the next number: 3721, 3844, 3969, 4096, ?",
-      "options": [
-        "4425",
-        "4325",
-        "4125",
-        "4225"
+        "793",
+        "893",
+        "593",
+        "693"
       ],
       "answer": 3,
-      "explanation": "These are squares of consecutive integers 61 to 64. Next is (65)²=4225.",
+      "explanation": "One part is 891/(7+2)=99; first = 7×99=693.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-039",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "What comes next? 13, 39, 117, 351, ?",
+      "id": "daily-20261210-013",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Ratio & Proportion",
+      "question": "Two numbers are in the ratio 13:14. Their sum is 1161. Find the first number.",
       "options": [
-        "1253",
-        "1153",
-        "1053",
-        "953"
+        "759",
+        "559",
+        "659",
+        "459"
+      ],
+      "answer": 1,
+      "explanation": "One part is 1161/(13+14)=43; first = 13×43=559.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-014",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Ratio & Proportion",
+      "question": "Two numbers are in the ratio 5:6. Their sum is 176. Find the first number.",
+      "options": [
+        "80",
+        "70",
+        "100",
+        "90"
+      ],
+      "answer": 0,
+      "explanation": "One part is 176/(5+6)=16; first = 5×16=80.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-015",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Simple Interest",
+      "question": "Find the simple interest on ₹80500 at 3% per annum for 2 years.",
+      "options": [
+        "4930",
+        "4830",
+        "5030",
+        "4730"
+      ],
+      "answer": 1,
+      "explanation": "SI = P×R×T/100 = 80500×3×2/100 = ₹4830.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-016",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Simple Interest",
+      "question": "Find the simple interest on ₹91500 at 6% per annum for 4 years.",
+      "options": [
+        "21860",
+        "22160",
+        "21960",
+        "22060"
       ],
       "answer": 2,
-      "explanation": "Each term is multiplied by 3; 351×3=1053.",
+      "explanation": "SI = P×R×T/100 = 91500×6×4/100 = ₹21960.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-040",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "What comes next? 14, 28, 56, 112, ?",
+      "id": "daily-20261210-017",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Simple Interest",
+      "question": "Find the simple interest on ₹41000 at 7% per annum for 2 years.",
       "options": [
-        "224",
-        "274",
-        "199",
-        "249"
-      ],
-      "answer": 0,
-      "explanation": "Each term is multiplied by 2; 112×2=224.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-041",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Number Series",
-      "question": "What comes next? 6, 12, 24, 48, ?",
-      "options": [
-        "96",
-        "116",
-        "106",
-        "86"
-      ],
-      "answer": 0,
-      "explanation": "Each term is multiplied by 2; 48×2=96.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-042",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Alphabet Series",
-      "question": "Complete the letter series: A, C, E, G, I, ?",
-      "options": [
-        "K",
-        "J",
-        "L",
-        "I"
-      ],
-      "answer": 0,
-      "explanation": "Letters advance 2 places cyclically (A follows Z). After I comes K.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-043",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Alphabet Series",
-      "question": "Complete the letter series: Z, E, J, O, T, ?",
-      "options": [
-        "Z",
-        "W",
-        "X",
-        "Y"
+        "5940",
+        "5840",
+        "5640",
+        "5740"
       ],
       "answer": 3,
-      "explanation": "Letters advance 5 places cyclically (A follows Z). After T comes Y.",
+      "explanation": "SI = P×R×T/100 = 41000×7×2/100 = ₹5740.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-044",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Alphabet Series",
-      "question": "Complete the letter series: S, V, Y, B, E, ?",
+      "id": "daily-20261210-018",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Algebra",
+      "question": "Solve 12x + 5 = 77. Find x.",
       "options": [
-        "H",
-        "G",
-        "F",
-        "I"
+        "6",
+        "10",
+        "8",
+        "4"
       ],
       "answer": 0,
-      "explanation": "Letters advance 3 places cyclically (A follows Z). After E comes H.",
+      "explanation": "12x = 77−5 = 72; x = 72/12 = 6.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-045",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Alphabet Series",
-      "question": "Complete the letter series: K, M, O, Q, S, ?",
+      "id": "daily-20261210-019",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Algebra",
+      "question": "Solve 7x + 10 = 94. Find x.",
       "options": [
-        "S",
-        "V",
-        "U",
-        "T"
+        "12",
+        "16",
+        "14",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "7x = 94−10 = 84; x = 84/7 = 12.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-020",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Algebra",
+      "question": "Solve 11x + 17 = 325. Find x.",
+      "options": [
+        "32",
+        "28",
+        "24",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "11x = 325−17 = 308; x = 308/11 = 28.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-021",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Speed, Time & Distance",
+      "question": "A train travels at 20 km/h for 9 hours. How far does it travel?",
+      "options": [
+        "205 km",
+        "155 km",
+        "180 km",
+        "230 km"
       ],
       "answer": 2,
-      "explanation": "Letters advance 2 places cyclically (A follows Z). After S comes U.",
+      "explanation": "Distance = speed×time = 20×9 = 180 km.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-046",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Ranking & Order",
-      "question": "A student ranks 5th from the left and 55th from the right. How many students are there?",
+      "id": "daily-20261210-022",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Speed, Time & Distance",
+      "question": "A train travels at 77 km/h for 5 hours. How far does it travel?",
       "options": [
-        "49",
-        "69",
-        "79",
-        "59"
+        "410 km",
+        "435 km",
+        "360 km",
+        "385 km"
       ],
       "answer": 3,
-      "explanation": "Add the left and right ranks and subtract one for the person counted twice: 5+55−1 = 59.",
+      "explanation": "Distance = speed×time = 77×5 = 385 km.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-047",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Ranking & Order",
-      "question": "A student ranks 14th from the left and 24th from the right. How many students are there?",
+      "id": "daily-20261210-023",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Mensuration",
+      "question": "Find the area of a rectangle 44 cm long and 17 cm wide.",
       "options": [
-        "33",
-        "37",
-        "41",
-        "45"
+        "648 cm²",
+        "748 cm²",
+        "848 cm²",
+        "948 cm²"
       ],
       "answer": 1,
-      "explanation": "Add the left and right ranks and subtract one for the person counted twice: 14+24−1 = 37.",
+      "explanation": "Area = 44×17 = 748 cm².",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-048",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Ranking & Order",
-      "question": "A student ranks 9th from the left and 58th from the right. How many students are there?",
+      "id": "daily-20261210-024",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Mensuration",
+      "question": "Find the area of a rectangle 37 cm long and 19 cm wide.",
       "options": [
-        "66",
-        "56",
-        "86",
-        "76"
-      ],
-      "answer": 0,
-      "explanation": "Add the left and right ranks and subtract one for the person counted twice: 9+58−1 = 66.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-049",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Direction Sense",
-      "question": "A person walks 20 km east, then 48 km north. What is the shortest distance from the starting point?",
-      "options": [
-        "62 km",
-        "42 km",
-        "52 km",
-        "72 km"
+        "803 cm²",
+        "603 cm²",
+        "703 cm²",
+        "903 cm²"
       ],
       "answer": 2,
-      "explanation": "Using Pythagoras: √(20²+48²) = 52 km.",
+      "explanation": "Area = 37×19 = 703 cm².",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-050",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Direction Sense",
-      "question": "A person walks 56 km east, then 192 km north. What is the shortest distance from the starting point?",
+      "id": "daily-20261210-025",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Number System",
+      "question": "Find the HCF of 18 and 117.",
       "options": [
-        "175 km",
-        "225 km",
-        "200 km",
-        "250 km"
-      ],
-      "answer": 2,
-      "explanation": "Using Pythagoras: √(56²+192²) = 200 km.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-051",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Direction Sense",
-      "question": "A person walks 16 km east, then 30 km north. What is the shortest distance from the starting point?",
-      "options": [
-        "42 km",
-        "34 km",
-        "30 km",
-        "38 km"
-      ],
-      "answer": 1,
-      "explanation": "Using Pythagoras: √(16²+30²) = 34 km.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-052",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Coding-Decoding",
-      "question": "In a code, each letter moves 3 positions forward in the alphabet. How is SCHOOL written?",
-      "options": [
-        "VFKRRO",
-        "WGLSSP",
-        "UEJQQN",
-        "XHMTTQ"
-      ],
-      "answer": 0,
-      "explanation": "Shift each letter of SCHOOL forward by 3 positions to obtain VFKRRO.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-053",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Coding-Decoding",
-      "question": "In a code, each letter moves 1 positions forward in the alphabet. How is FRIEND written?",
-      "options": [
-        "GSJFOE",
-        "HTKGPF",
-        "FRIEND",
-        "IULHQG"
-      ],
-      "answer": 0,
-      "explanation": "Shift each letter of FRIEND forward by 1 positions to obtain GSJFOE.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-054",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Coding-Decoding",
-      "question": "In a code, each letter moves 1 positions forward in the alphabet. How is BREAD written?",
-      "options": [
-        "EUHDG",
-        "CSFBE",
-        "BREAD",
-        "DTGCF"
-      ],
-      "answer": 1,
-      "explanation": "Shift each letter of BREAD forward by 1 positions to obtain CSFBE.",
-      "difficulty": "Easy",
-      "kind": "Original daily practice"
-    },
-    {
-      "id": "daily-20261209-055",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Analogy",
-      "question": "If 19 is related to 361, then 3 is related to what number?",
-      "options": [
-        "11",
         "9",
         "7",
+        "11",
         "13"
       ],
-      "answer": 1,
-      "explanation": "The rule is squaring: 19²=361, so 3²=9.",
+      "answer": 0,
+      "explanation": "HCF(18, 117) = 9 because 2 and 13 are coprime.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-056",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Analogy",
-      "question": "If 19 is related to 361, then 5 is related to what number?",
+      "id": "daily-20261210-026",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Number System",
+      "question": "Find the HCF of 234 and 72.",
       "options": [
-        "21",
-        "29",
-        "33",
-        "25"
+        "22",
+        "14",
+        "18",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "HCF(234, 72) = 18 because 13 and 4 are coprime.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-027",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Number System",
+      "question": "Find the LCM of 7 and 29.",
+      "options": [
+        "228",
+        "253",
+        "178",
+        "203"
       ],
       "answer": 3,
-      "explanation": "The rule is squaring: 19²=361, so 5²=25.",
+      "explanation": "LCM = 7×29/HCF(7,29) = 203.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-057",
-      "date": "2026-12-09",
-      "topic": "Reasoning",
-      "skill": "Analogy",
-      "question": "If 40 is related to 1600, then 20 is related to what number?",
+      "id": "daily-20261210-028",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Number System",
+      "question": "Find the LCM of 5 and 26.",
       "options": [
-        "400",
-        "375",
-        "425",
-        "450"
+        "120",
+        "140",
+        "130",
+        "150"
+      ],
+      "answer": 2,
+      "explanation": "LCM = 5×26/HCF(5,26) = 130.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-029",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Time & Work",
+      "question": "A completes a task in 144 days and B in 288 days. How many days together?",
+      "options": [
+        "106 days",
+        "96 days",
+        "116 days",
+        "86 days"
+      ],
+      "answer": 1,
+      "explanation": "Combined time = (144×288)/(144+288) = 96 days.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-030",
+      "date": "2026-12-10",
+      "topic": "Mathematics",
+      "skill": "Time & Work",
+      "question": "A completes a task in 213 days and B in 426 days. How many days together?",
+      "options": [
+        "162 days",
+        "142 days",
+        "132 days",
+        "152 days"
+      ],
+      "answer": 1,
+      "explanation": "Combined time = (213×426)/(213+426) = 142 days.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-031",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "Complete the series: 13, 34, 55, 76, 97, ?",
+      "options": [
+        "118",
+        "128",
+        "138",
+        "108"
       ],
       "answer": 0,
-      "explanation": "The rule is squaring: 40²=1600, so 20²=400.",
+      "explanation": "The common difference is +21; 97+21 = 118.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-058",
-      "date": "2026-12-09",
+      "id": "daily-20261210-032",
+      "date": "2026-12-10",
       "topic": "Reasoning",
-      "skill": "Logical Operations",
-      "question": "If a ★ b means (a+b)×7, find 31 ★ 14.",
+      "skill": "Number Series",
+      "question": "Complete the series: 58, 75, 92, 109, 126, ?",
       "options": [
-        "365",
-        "340",
-        "290",
-        "315"
+        "133",
+        "143",
+        "153",
+        "163"
+      ],
+      "answer": 1,
+      "explanation": "The common difference is +17; 126+17 = 143.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-033",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "Complete the series: 146, 164, 182, 200, 218, ?",
+      "options": [
+        "261",
+        "236",
+        "211",
+        "286"
+      ],
+      "answer": 1,
+      "explanation": "The common difference is +18; 218+18 = 236.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-034",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "Complete the series: 36, 51, 66, 81, 96, ?",
+      "options": [
+        "121",
+        "131",
+        "101",
+        "111"
       ],
       "answer": 3,
-      "explanation": "Substitute a=31 and b=14 into the defined operation: (31+14)×7 = 315.",
+      "explanation": "The common difference is +15; 96+15 = 111.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-059",
-      "date": "2026-12-09",
+      "id": "daily-20261210-035",
+      "date": "2026-12-10",
       "topic": "Reasoning",
-      "skill": "Logical Operations",
-      "question": "If a ★ b means (a+b)×8, find 6 ★ 30.",
+      "skill": "Number Series",
+      "question": "Complete the series: 39, 54, 69, 84, 99, ?",
       "options": [
-        "338",
-        "288",
-        "263",
-        "313"
+        "124",
+        "104",
+        "114",
+        "134"
       ],
-      "answer": 1,
-      "explanation": "Substitute a=6 and b=30 into the defined operation: (6+30)×8 = 288.",
+      "answer": 2,
+      "explanation": "The common difference is +15; 99+15 = 114.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     },
     {
-      "id": "daily-20261209-060",
-      "date": "2026-12-09",
+      "id": "daily-20261210-036",
+      "date": "2026-12-10",
       "topic": "Reasoning",
-      "skill": "Logical Operations",
-      "question": "If a ★ b means (a+b)×5, find 19 ★ 25.",
+      "skill": "Number Series",
+      "question": "Find the next number: 6084, 6241, 6400, 6561, ?",
       "options": [
-        "195",
-        "220",
-        "270",
-        "245"
+        "6724",
+        "6824",
+        "6924",
+        "6624"
+      ],
+      "answer": 0,
+      "explanation": "These are squares of consecutive integers 78 to 81. Next is (82)²=6724.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-037",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "Find the next number: 9, 16, 25, 36, ?",
+      "options": [
+        "69",
+        "39",
+        "59",
+        "49"
+      ],
+      "answer": 3,
+      "explanation": "These are squares of consecutive integers 3 to 6. Next is (7)²=49.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-038",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "Find the next number: 784, 841, 900, 961, ?",
+      "options": [
+        "1124",
+        "1024",
+        "924",
+        "1224"
       ],
       "answer": 1,
-      "explanation": "Substitute a=19 and b=25 into the defined operation: (19+25)×5 = 220.",
+      "explanation": "These are squares of consecutive integers 28 to 31. Next is (32)²=1024.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-039",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "What comes next? 10, 40, 160, 640, ?",
+      "options": [
+        "2760",
+        "2660",
+        "2460",
+        "2560"
+      ],
+      "answer": 3,
+      "explanation": "Each term is multiplied by 4; 640×4=2560.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-040",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "What comes next? 10, 20, 40, 80, ?",
+      "options": [
+        "135",
+        "160",
+        "185",
+        "210"
+      ],
+      "answer": 1,
+      "explanation": "Each term is multiplied by 2; 80×2=160.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-041",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Number Series",
+      "question": "What comes next? 11, 44, 176, 704, ?",
+      "options": [
+        "3016",
+        "2816",
+        "2716",
+        "2916"
+      ],
+      "answer": 1,
+      "explanation": "Each term is multiplied by 4; 704×4=2816.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-042",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Alphabet Series",
+      "question": "Complete the letter series: M, S, Y, E, K, ?",
+      "options": [
+        "Q",
+        "O",
+        "R",
+        "P"
+      ],
+      "answer": 0,
+      "explanation": "Letters advance 6 places cyclically (A follows Z). After K comes Q.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-043",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Alphabet Series",
+      "question": "Complete the letter series: M, P, S, V, Y, ?",
+      "options": [
+        "C",
+        "A",
+        "Z",
+        "B"
+      ],
+      "answer": 3,
+      "explanation": "Letters advance 3 places cyclically (A follows Z). After Y comes B.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-044",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Alphabet Series",
+      "question": "Complete the letter series: D, K, R, Y, F, ?",
+      "options": [
+        "M",
+        "N",
+        "L",
+        "K"
+      ],
+      "answer": 0,
+      "explanation": "Letters advance 7 places cyclically (A follows Z). After F comes M.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-045",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Alphabet Series",
+      "question": "Complete the letter series: X, C, H, M, R, ?",
+      "options": [
+        "V",
+        "W",
+        "X",
+        "U"
+      ],
+      "answer": 1,
+      "explanation": "Letters advance 5 places cyclically (A follows Z). After R comes W.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-046",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Ranking & Order",
+      "question": "A student ranks 7th from the left and 25th from the right. How many students are there?",
+      "options": [
+        "27",
+        "35",
+        "31",
+        "39"
+      ],
+      "answer": 2,
+      "explanation": "Add the left and right ranks and subtract one for the person counted twice: 7+25−1 = 31.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-047",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Ranking & Order",
+      "question": "A student ranks 9th from the left and 62th from the right. How many students are there?",
+      "options": [
+        "60",
+        "90",
+        "70",
+        "80"
+      ],
+      "answer": 2,
+      "explanation": "Add the left and right ranks and subtract one for the person counted twice: 9+62−1 = 70.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-048",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Ranking & Order",
+      "question": "A student ranks 14th from the left and 49th from the right. How many students are there?",
+      "options": [
+        "72",
+        "62",
+        "82",
+        "52"
+      ],
+      "answer": 1,
+      "explanation": "Add the left and right ranks and subtract one for the person counted twice: 14+49−1 = 62.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-049",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Direction Sense",
+      "question": "A person walks 85 km east, then 204 km north. What is the shortest distance from the starting point?",
+      "options": [
+        "271 km",
+        "246 km",
+        "196 km",
+        "221 km"
+      ],
+      "answer": 3,
+      "explanation": "Using Pythagoras: √(85²+204²) = 221 km.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-050",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Direction Sense",
+      "question": "A person walks 60 km east, then 80 km north. What is the shortest distance from the starting point?",
+      "options": [
+        "120 km",
+        "90 km",
+        "100 km",
+        "110 km"
+      ],
+      "answer": 2,
+      "explanation": "Using Pythagoras: √(60²+80²) = 100 km.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-051",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Direction Sense",
+      "question": "A person walks 184 km east, then 345 km north. What is the shortest distance from the starting point?",
+      "options": [
+        "391 km",
+        "416 km",
+        "366 km",
+        "441 km"
+      ],
+      "answer": 0,
+      "explanation": "Using Pythagoras: √(184²+345²) = 391 km.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-052",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Coding-Decoding",
+      "question": "In a code, each letter moves 2 positions forward in the alphabet. How is WINDOW written?",
+      "options": [
+        "YKPFQY",
+        "XJOEPX",
+        "AMRHSA",
+        "ZLQGRZ"
+      ],
+      "answer": 0,
+      "explanation": "Shift each letter of WINDOW forward by 2 positions to obtain YKPFQY.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-053",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Coding-Decoding",
+      "question": "In a code, each letter moves 4 positions forward in the alphabet. How is MANGO written?",
+      "options": [
+        "PDQJR",
+        "RFSLT",
+        "QERKS",
+        "SGTMU"
+      ],
+      "answer": 2,
+      "explanation": "Shift each letter of MANGO forward by 4 positions to obtain QERKS.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-054",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Coding-Decoding",
+      "question": "In a code, each letter moves 3 positions forward in the alphabet. How is BRIDGE written?",
+      "options": [
+        "EULGJH",
+        "DTKFIG",
+        "GWNILJ",
+        "FVMHKI"
+      ],
+      "answer": 0,
+      "explanation": "Shift each letter of BRIDGE forward by 3 positions to obtain EULGJH.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-055",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Analogy",
+      "question": "If 2 is related to 4, then 16 is related to what number?",
+      "options": [
+        "281",
+        "306",
+        "256",
+        "231"
+      ],
+      "answer": 2,
+      "explanation": "The rule is squaring: 2²=4, so 16²=256.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-056",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Analogy",
+      "question": "If 30 is related to 900, then 32 is related to what number?",
+      "options": [
+        "924",
+        "1124",
+        "1024",
+        "1224"
+      ],
+      "answer": 2,
+      "explanation": "The rule is squaring: 30²=900, so 32²=1024.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-057",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Analogy",
+      "question": "If 6 is related to 36, then 30 is related to what number?",
+      "options": [
+        "1000",
+        "800",
+        "1100",
+        "900"
+      ],
+      "answer": 3,
+      "explanation": "The rule is squaring: 6²=36, so 30²=900.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-058",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Logical Operations",
+      "question": "If a ★ b means (a+b)×3, find 10 ★ 7.",
+      "options": [
+        "41",
+        "51",
+        "61",
+        "71"
+      ],
+      "answer": 1,
+      "explanation": "Substitute a=10 and b=7 into the defined operation: (10+7)×3 = 51.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-059",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Logical Operations",
+      "question": "If a ★ b means (a+b)×4, find 32 ★ 22.",
+      "options": [
+        "266",
+        "216",
+        "191",
+        "241"
+      ],
+      "answer": 1,
+      "explanation": "Substitute a=32 and b=22 into the defined operation: (32+22)×4 = 216.",
+      "difficulty": "Easy",
+      "kind": "Original daily practice"
+    },
+    {
+      "id": "daily-20261210-060",
+      "date": "2026-12-10",
+      "topic": "Reasoning",
+      "skill": "Logical Operations",
+      "question": "If a ★ b means (a+b)×4, find 38 ★ 38.",
+      "options": [
+        "354",
+        "329",
+        "304",
+        "279"
+      ],
+      "answer": 2,
+      "explanation": "Substitute a=38 and b=38 into the defined operation: (38+38)×4 = 304.",
       "difficulty": "Easy",
       "kind": "Original daily practice"
     }
