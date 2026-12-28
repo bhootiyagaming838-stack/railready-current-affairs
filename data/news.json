@@ -1,11 +1,27 @@
 {
-  "updatedAt": "2026-12-27T07:28:44.184832+00:00",
+  "updatedAt": "2026-12-28T08:25:55.721789+00:00",
   "notes": [
+    {
+      "topic": "Railways",
+      "headline": "Railways Keeps Kashmir Valley Connected Amid Heavy Snowfall",
+      "date": "2026-12-27",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenc5TWs5WjB5ZWRyWlQyczQtZ2RGR0NfYUJNQWVSUWMySXJuYy1kblBxTDF4ZHF0bHdBS2xwRkI0ME5va1pFMTJtSWxWa0l1OWIzSW1TU245Zm9RZ0VsMjFCMTVZZVdkeFY1Rl8zQTBBeXZnMUw4NkJqbG54SGlzX0t3?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
     {
       "topic": "Government Schemes",
       "headline": "Ministry of Panchayati Raj & Department of Fisheries Jointly Celebrate India’s success in lifting nearly 50 Crore Citizens out of Poverty",
       "date": "2026-12-27",
       "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nTHJ5SVZUbWp4QjJxdGdzdzVPSWFLMlozRUUta2Z2VWhnOUd0ZlFTRGJzY1dLM0ZaRnJhM1I1a0pNUzRDMThCMXBoRlh4QWJZUDd3RWhBNWJ5WFVOWWE0aHFVWDVwYl9JSWhBamt3UGU?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Science",
+      "headline": "Year-End Review 2026: Indian Council of Agricultural Research (ICAR), Department of Agricultural Research and Education (DARE)",
+      "date": "2026-12-27",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hRzZOeWdCdHd4WXNGNDhlYVdmanFFSEVtdXBZSE9ta2p5ajllWGV1X2NLZUlsRGlRNWZyZVZueThJNFlWaGR3Q3JyZURPa3NCRDdrQWwyU2dLdjVpRFE3bjFKU0FQckx2?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -42,6 +58,14 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
+      "topic": "Railways",
+      "headline": "Indian Railways’ Safety Push Brings Down Consequential Train Accidents to 31 in 2024–25 and 3 in 2025–26 from 1,711 in 2004–14: Ashwini Vaishnaw",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yX0dMQm5IbHFjSmdqcFZHcnNLNTZ1Q0dwWnFnLUs3LUZZbXJkbjBZT0hCOWQ1cFdINTJQNGViLVJRMkxwUjB0a1ZnVVZyNGY4cmVTY2NOUldpYXZ3YUVTdFY2ZlVERVpWaUk0?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
       "topic": "Science",
       "headline": "India-France Space Cooperation Enters New Phase with Focus on Human Spaceflight, Start-ups and New Space Ecosystem: Dr. Jitendra Singh",
       "date": "2026-12-26",
@@ -54,6 +78,22 @@
       "headline": "President of India Presents Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) 2026 Today at Vigyan Bhawan",
       "date": "2026-12-26",
       "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4dHhMeGdadFo2TnFaMXU4WlN2M1NLLUVaOXdtMU9fOVQ3QzRUamt1djB2ZVVHcmtidkYtMjg0d3A1WTNnQndXSVBma1ozTlctUkVqcm9xN1Q4VDV6OGRua0Jnb1kyelpiYWI4cUlnTzMyZU5FWWs1OURCcw?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "National Affairs",
+      "headline": "PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04dHNTUEozLTRJMGExSWFQalpyREN4SjR5ZDdwUHROcFNBaDJjVzNOeEl1aFdKbmV4dXZ5Ym5Nc0VaSmhUZmc3WTdfRUNieEtFeEhwN0hzVXg3VElXeEFnNmoxTVdacUZT?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "National Affairs",
+      "headline": "Prime Minister Shri Narendra Modi addresses media ahead of the start of the Winter Session of Parliament",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMXpLNi1rSHg3UkM1SGwxc2paUE8xTWxKZW1rVzRYT2h0T25VS1NsSEItVDMybmllSk41Ylh4UFROV2c2ZFl6b0k2WldqcFdXbkJ5UXZnZ1ppVC1GeG9paWpEdGVpeVFmaV9xLVNfQXU?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -93,7 +133,7 @@
       "topic": "Railways",
       "headline": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
       "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fR1AzVUREWWtvOTlrdTBzaF9McjNrOUY1NUg4TzgtX09uUVB5bDRRb0Vra3g5c0FFMno1Z3FzTjM0LVZRUXREZXlGRW9vOG5TeFhkNmtFNVBtLWRiMTlWYnU5MEg0cnVP?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUHlaU1VGTkVJYUg2WjJ3c2VhR294RW5yM1k3Nk9LQ0lzWEpfZGwzTVljSmV3c0RHTEJqVzh1STJBbnNnMGEzZVg2SWZjc0ZFS2NNSHNzTllXdFNCODIzQjJfNnU4Y1JLejgxcUVsUWdxRXBDSS1YbkFvZw?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -122,26 +162,10 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
-      "topic": "Economy",
-      "headline": "Union Home Minister Shri Amit Shah Performs Bhoomi Poojan for Asia’s First Telecom Manufacturing Zone in Gwalior, Highlights India’s Digital Transformation as Broadband Connections Surge to 106 Crore and Data Costs Drop to ₹7 per GB",
-      "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmRjNVcWVXVlRCOERqdFl5dGpnWEg1MHVRSFppNUtRVUxSUExnTWdBN2IxMzNFUGZreGdRbnJOUHNTNGRJdG1WT0l2eUg2RV9oTWNBOHNUWGQ0RzFIZm5UbGlyd0VpTG9z?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
       "topic": "Science",
       "headline": "PARLIAMENT QUESTION: PUBLIC-PRIVATE PARTNERSHIP IN NATIONAL SPACE ECOSYSTEM",
       "date": "2026-12-24",
       "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55RmI1UDJhQnZWUGE3LWFYZHBiX09xUmFQTDZmTGdTX1NSYVo3NVZIdVNlR3A4clNtb1VRWUxIWlgzNHZKTXJiLUdYNWtPRWFPU3I4XzdrYm9lM05aV1M3WEJwTi0zSzU0MWwwTDllYzZOWUlmRWUzS0dTZGpMQQ?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Science",
-      "headline": "PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR",
-      "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wUTNORC1kNWF4UWlDN3ZsX2tfMnFaOHRJN0dBQ25PQXlJRFFwMWtiNjMxT2lLaGNBYUpPWW9ldHFVSXFsUmN0MlZFXzVhTnpRM2l1UklMc1ZxLVF0Wk5zTFBldFFsVFBQazJJ?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -165,7 +189,7 @@
       "topic": "National Affairs",
       "headline": "PRESIDENT OF INDIA’S GREETINGS ON THE EVE OF CHRISTMAS",
       "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85QWFiTlhwZ28yT2NJeHI2NEtSVDVGVzlGX3VKVlRkOEhRb0E3YV90ajZ6UjhkRy1vUWEtMlFYSFFpakVfeTZoMnR0cW1UeWtHYVhMT3VpM0tsM0RiSnNWci03VVYtTnJjaXJaWC0wWmktWUNxdDRoZ2xPRHU?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Hdzk5ZnVuSUxsTnBDLV9XX05qR1JuMm1WZFNOUW85RmdzYkYtc2FHbmNFcUhMS2x2MWlDSVNVUHRqbFhocnM4d3dIeFlwME1vZnFuLUs0QnFvdERNRW44UDc0ZkhQMmgxVERKd1NDcm01RUFNUEtsS2hPV1A?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -174,6 +198,22 @@
       "headline": "Cabinet briefing",
       "date": "2026-12-24",
       "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTE5vdnRraFliblpEZ1dGM0lKLUxEYS1yMFROV0tpSm5DSzN1M1ZRU3NacndSeHRCbzJUcVBpMkdRamRCVmwtQjZYYUNSLVZSVF81OWM2SjY3a0N1YXJ4a2ZNellxNThadXdXUHBJUHFnM20wQ3lSVmVjblpid2lfRVRZUlpoUWdxWDhCdVkydWpuUFY3dnJwelVOdmNpN0hKbkFwMDhn?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Economy",
+      "headline": "Union Home Minister Shri Amit Shah Performs Bhoomi Poojan for Asia’s First Telecom Manufacturing Zone in Gwalior, Highlights India’s Digital Transformation as Broadband Connections Surge to 106 Crore and Data Costs Drop to ₹7 per GB",
+      "date": "2026-12-24",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmRjNVcWVXVlRCOERqdFl5dGpnWEg1MHVRSFppNUtRVUxSUExnTWdBN2IxMzNFUGZreGdRbnJOUHNTNGRJdG1WT0l2eUg2RV9oTWNBOHNUWGQ0RzFIZm5UbGlyd0VpTG9z?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Science",
+      "headline": "PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR",
+      "date": "2026-12-24",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wUTNORC1kNWF4UWlDN3ZsX2tfMnFaOHRJN0dBQ25PQXlJRFFwMWtiNjMxT2lLaGNBYUpPWW9ldHFVSXFsUmN0MlZFXzVhTnpRM2l1UklMc1ZxLVF0Wk5zTFBldFFsVFBQazJJ?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -202,6 +242,14 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
+      "topic": "Railways",
+      "headline": "Chief Labour Commissioner (Central) engages with Railway Board to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+      "date": "2026-12-23",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5U3FCaHJfLTBodnFKajJFSno0VlhBM0xaTmdNX3JaTy1SZ19zYjBBNlhwaGlLOVprUjRFX3NQVkZGMmJzTklzOEdJdnh3a3Z5UDd2ckJtc3liWVQ5d2xRTFhUM19Ga0JTWUZOMEdKeUJXV1JiQTRGTmhOaHZiUQ?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
       "topic": "Economy",
       "headline": "Year-End Review 2026 of the Ministry of Commerce and Industry, the Department of Commerce",
       "date": "2026-12-23",
@@ -218,18 +266,10 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
-      "topic": "Economy",
-      "headline": "Union Home Minister Shri Amit Shah to Grace Bhoomipoojan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PYWVqblR0WUlqVGlYcW9EU2gwVW1USFhzZ19vYnZuOEpndF85aU9tSU1BaWVfSkJ5c0FaMUpfY3NRQXh2MUloNlZOUWk4UXpveDBsNXpKMmxJLUl1ZEJZWGdUbDdNc0pFXzBkeUpJeHg2VHZIdUtnVUVn?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
       "topic": "Science",
-      "headline": "PARLIAMENT QUESTION: INDIA’S SATELLITE SUPPLY CHAIN",
+      "headline": "PARLIAMENT QUESTION: EXPANSION OF INDIGENOUS NUCLEAR ENERGY PROJECTS",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtcWxENVdlRXZBSjItcDgyYWwyWDlnRDZ4TnRhdE5aYXVkYjdzTjFoZmxPYl9PZXFYekxXbVlGZXJpc251b1hIQll2NXNWTFdFTWEwNDNkLWtTOUE0a0hZNUxHNHEwZmdvenk5NWk5QlMweERsUnhsczR0X1A?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQWtCTDl2TnFrZkNieEVMa2RrT0doVlowNEsxZlFUTkFyVnFXaS0tNEVob1dXeFgyRmhBeTk2VlNLMVhNNkFyOHpOTkd0OXA3ZmRMRnplTG5FQ0x5VHBBNVBfd0lZUFpV?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -238,6 +278,14 @@
       "headline": "PARLIAMENT QUESTION: EARTH OBSERVATION SATELLITE-05",
       "date": "2026-12-23",
       "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ja0xzMGpFMTJYd2NTaWZLTVd3SW1lc1ZlNUlEenQtNU5mdElkNlZwVDhoZkgtelBidEtpQnllV0JGLXFLRDZSOE9JbWVzalBsMW9wLXlLbnh0bE44bjU3VFc2MW9UalJxYzNJdUkzbzUwVXRTSlZMbFJGQlg?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Science",
+      "headline": "PARLIAMENT QUESTION: INDIA’S SATELLITE SUPPLY CHAIN",
+      "date": "2026-12-23",
+      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtcWxENVdlRXZBSjItcDgyYWwyWDlnRDZ4TnRhdE5aYXVkYjdzTjFoZmxPYl9PZXFYekxXbVlGZXJpc251b1hIQll2NXNWTFdFTWEwNDNkLWtTOUE0a0hZNUxHNHEwZmdvenk5NWk5QlMweERsUnhsczR0X1A?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -267,17 +315,25 @@
     },
     {
       "topic": "National Affairs",
-      "headline": "PARLIAMENT QUESTION: SURVEY OF INDIA’S NATIONAL GEO PLATFORM",
+      "headline": "LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO FORMER PRIME MINISTER CHAUDHARY CHARAN SINGH",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMQTFVQk0taG8tLVZILXdiWF84WmVoTUhvLUJtVXBfRV9NTzhOOGhLWVk4b3U4c3VBeUtyYnBFdW5rZ1diamgzakRUcThORmJsTVBQZ3JpVEE5RXBTVVRlWWRYN0h6X0VQU0RzRWdtbEY?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55YVpSVGxxRlp0MnY0dkpHQmxVMnl5MDFNa2pfQ01sVFd5M2h5NlN4WllSWkh4Z3JIbEpaYmwzS2s0bXVDRk9BaGdXck4zUDVGQzBFYWphdFN5N2VDMy11ZW53cS1LWTIyekM0ZWp3ejJkRnQ0d1k4ODdR?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Economy",
+      "headline": "Union Home Minister Shri Amit Shah to Grace Bhoomipoojan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026",
+      "date": "2026-12-23",
+      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PYWVqblR0WUlqVGlYcW9EU2gwVW1USFhzZ19vYnZuOEpndF85aU9tSU1BaWVfSkJ5c0FaMUpfY3NRQXh2MUloNlZOUWk4UXpveDBsNXpKMmxJLUl1ZEJZWGdUbDdNc0pFXzBkeUpJeHg2VHZIdUtnVUVn?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
       "topic": "National Affairs",
-      "headline": "LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO FORMER PRIME MINISTER CHAUDHARY CHARAN SINGH",
+      "headline": "PARLIAMENT QUESTION: SURVEY OF INDIA’S NATIONAL GEO PLATFORM",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55YVpSVGxxRlp0MnY0dkpHQmxVMnl5MDFNa2pfQ01sVFd5M2h5NlN4WllSWkh4Z3JIbEpaYmwzS2s0bXVDRk9BaGdXck4zUDVGQzBFYWphdFN5N2VDMy11ZW53cS1LWTIyekM0ZWp3ejJkRnQ0d1k4ODdR?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMQTFVQk0taG8tLVZILXdiWF84WmVoTUhvLUJtVXBfRV9NTzhOOGhLWVk4b3U4c3VBeUtyYnBFdW5rZ1diamgzakRUcThORmJsTVBQZ3JpVEE5RXBTVVRlWWRYN0h6X0VQU0RzRWdtbEY?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -346,10 +402,10 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
-      "topic": "Railways",
-      "headline": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+      "topic": "Economy",
+      "headline": "Industrial Infrastructure: Building the Foundations of Manufacturing Growth",
       "date": "2026-12-22",
-      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUJ5SzY3VWFRMm9JNWxrQU9UTGwzODhiT0ItQUt0MlpHSGhzdFVwVnpxLVMweXEtbG9BYWM3TURQVkJmTjBhbkNDNWU5TDBTWmY5LVpUdXdVMW03QzZZWDNpTThxU2xWMG40dEFndngtQkdkUVAyYVo3ek9vV0g2OA?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOWDRqRld4d1JRbmVfSGduWndyVzNWNWZ0UUZTVGFKbWFRQWpycG1EZTNoeGUyNFA1bDJueGVSMF9NN0dULW05bTBRSWlrbWVNb0psTk1GcldQTW5mUXk5T0RCNjBCcFhodTRoWWRhTzY0SVpFT3VuSjZESi0xTUdsLWU4aXNWRUM3UzNaaXJGaFVYWFM2ZFMtS2NHa1kwMDFKUWFSLVJSSTRaMWxhZzZ6M3pERDItWWs5eHp6RGo2NVJZNUNtMjh1R0stVkRkSWJ6SEJKRzBzdVROUmZMelZwUzUxbkNRaUItdzEzMG1JV1JfV3g5Vk5KS2V1RVA4NHY0SzRaYnB3MGVGVWwtMlZKQnJueTFQcVJaQlNPVXhwLTRzY29DVmllbnpCdU5XbEM0N3pmcDFOSDNiWVJLbHBnenhrcnlkYkE4dWRqcDFSQ3YtTnllYXY0Tmc4X005aWhOd3dZdy1kUks4WldoZk9RdjhwYzdiWkc5QXBISQ?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -370,18 +426,26 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
-      "topic": "Economy",
-      "headline": "Advanced manufacturing breakthrough can increase energy density and storage capacity of Lithium-Ion batteries",
-      "date": "2026-12-22",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTXItb1dLVFlqZGw1OFh2RV9BTjBmZDVmT0V0N050d2JKQUR2UXp1VGRfbURVZGwtQ2oydmdlYk4xeWN4ZkhSYlZFa2duY3ZUeWRHOTEyMVVnRERDQlB2UHdoVnFtMWRw?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
       "topic": "National Affairs",
       "headline": "Year End Review 2026: Ministry of Tourism",
       "date": "2026-12-22",
       "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51ZGFjcjdGbHRJSlVzSjBDeUZ2bWtaMS1wbUxQUHJLb2FJQW84X2dqLUVUVkgtUGRzcHFLYnB3R3JDQkFfaVBNbEpMTVR4Q1J5cmt1d0NPQlhYcHZkZFQ4ZWhfSXZPSG50Ykh4RkVaeXpJU0Q4NmR1ZUM0YV8?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Railways",
+      "headline": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+      "date": "2026-12-22",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUJ5SzY3VWFRMm9JNWxrQU9UTGwzODhiT0ItQUt0MlpHSGhzdFVwVnpxLVMweXEtbG9BYWM3TURQVkJmTjBhbkNDNWU5TDBTWmY5LVpUdXdVMW03QzZZWDNpTThxU2xWMG40dEFndngtQkdkUVAyYVo3ek9vV0g2OA?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Economy",
+      "headline": "Advanced manufacturing breakthrough can increase energy density and storage capacity of Lithium-Ion batteries",
+      "date": "2026-12-22",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTXItb1dLVFlqZGw1OFh2RV9BTjBmZDVmT0V0N050d2JKQUR2UXp1VGRfbURVZGwtQ2oydmdlYk4xeWN4ZkhSYlZFa2duY3ZUeWRHOTEyMVVnRERDQlB2UHdoVnFtMWRw?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -403,17 +467,9 @@
     },
     {
       "topic": "Railways",
-      "headline": "Railways Does not Consider Fares as a Trade Secret; Any Changes in Passenger Fare Rationalisation, Revisions, etc. Undertaken From Time to Time are Widely Published: Shri Ashwini Vaishnaw",
+      "headline": "Railways Strengthens Drainage Infrastructure to Enhance Track Safety in Andhra Pradesh",
       "date": "2026-12-21",
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14VUY5ek02X3g4UXJsTm85eXJjaEx3QnZNSHhoeEFPcExGR000aW16N3pYZUFEZFVqWU1rUGNKSEFYQW9QNE8wSTVrSU53TWNfbUpHV1Z1YU9TdmV6NmdjOGw4enp4Rk42cmt3bDIwcms?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Railways",
-      "headline": "With Reforms, Railways Carries 170 Per Cent More Cement in Last Four Months; Eyes Fly Ash Market Now",
-      "date": "2026-12-21",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55c0pXS1ZqeWVJU0dYbGNFdURmVkY3bHd1MWVacjJfaWtqRW1kX3dWVUNyUGhJaEpMbkt3WXJ5OVlxOEFFM2V2bk9QMDlsM3NqRWY2SC1oXzJuNVZLVk94UWFmeDVNT1A1ajBWZzRZMDZVQnVEQXZiVGlUaTRzSW8?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93WTZtb2I5VTF6MEM4azh3X0htZ21OSy1qMHh3Y3MtNDdzQ0dldEdMMF9rdXFBbUhJQm5kZ0pVZ0J3dGdoN0ppc2JpVHZvV21EZkxIMFk3WGhPM0dJS0FURUd3al80UW5XaDl6VGZvWERndE1HLUlZV2JpMDZ2QQ?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -434,18 +490,26 @@
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
-      "topic": "National Affairs",
-      "headline": "Parliament Question: Integrating Skill Development and Vocational Courses in Higher Educational Institutions",
+      "topic": "Railways",
+      "headline": "Railways Does not Consider Fares as a Trade Secret; Any Changes in Passenger Fare Rationalisation, Revisions, etc. Undertaken From Time to Time are Widely Published: Shri Ashwini Vaishnaw",
       "date": "2026-12-21",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bkxocFBOUnVPRjlZcVJna2tsUFdWNkhaWWE2VV9sdmhpc1oxZ09adVN2M043MFZJNnhZVFhpeEM2WGhFQTZRLXhMd1lfSDBjamswdmJmdnBUWENDNldyVS0wSjJpaWEy?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14VUY5ek02X3g4UXJsTm85eXJjaEx3QnZNSHhoeEFPcExGR000aW16N3pYZUFEZFVqWU1rUGNKSEFYQW9QNE8wSTVrSU53TWNfbUpHV1Z1YU9TdmV6NmdjOGw4enp4Rk42cmt3bDIwcms?oc=5",
+      "publisher": "Press Information Bureau",
+      "summary": "Source-linked headline. Open the original report to review the full facts."
+    },
+    {
+      "topic": "Railways",
+      "headline": "With Reforms, Railways Carries 170 Per Cent More Cement in Last Four Months; Eyes Fly Ash Market Now",
+      "date": "2026-12-21",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55c0pXS1ZqeWVJU0dYbGNFdURmVkY3bHd1MWVacjJfaWtqRW1kX3dWVUNyUGhJaEpMbkt3WXJ5OVlxOEFFM2V2bk9QMDlsM3NqRWY2SC1oXzJuNVZLVk94UWFmeDVNT1A1ajBWZzRZMDZVQnVEQXZiVGlUaTRzSW8?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
     {
       "topic": "National Affairs",
-      "headline": "Prime Minister Shri Narendra Modi addresses media ahead of the start of the Winter Session of Parliament",
+      "headline": "Parliament Question: Integrating Skill Development and Vocational Courses in Higher Educational Institutions",
       "date": "2026-12-21",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQXRWU2tLcVhON3JiUWk2WUp5ampoeG92ZXNKbjU3VzBManJ2OHRsbjdQRkp3clVhbTZKWFVKOEw4ZUEydUVvS0NkX01uTFZsZ2tveHhWVjhBUGw5NV9KWk9ZZDFYNzly?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bkxocFBOUnVPRjlZcVJna2tsUFdWNkhaWWE2VV9sdmhpc1oxZ09adVN2M043MFZJNnhZVFhpeEM2WGhFQTZRLXhMd1lfSDBjamswdmJmdnBUWENDNldyVS0wSjJpaWEy?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     },
@@ -894,70 +958,6 @@
       "headline": "PM Modi’s Vision Powers India’s First Rare Earth Magnet Plant in Hyderabad",
       "date": "2026-12-15",
       "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DazVmdjNVMUJ5MHZwdUZTWW8yV21ETWdBUlI1U0FUTkJzLUVMX0FtZ0wxMjZ1bEhqbzFDaWJiVnYtQjBXSFVTRFdOTHVhNkRXVV9qek96RTdpZVRlM2YxTk1HTU1GVjlCelhsOXJibkFuNWY5MU5Wa0hlUk8?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Awards & Sports",
-      "headline": "30th DGQA Inter-Zonal Volleyball Championship 2026–27 Begins at Khadki, Pune",
-      "date": "2026-12-15",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2ajVra2oxSFVqMDJUVHJwTnMyTlJyY0xHQ0lMcV8yRWstTFVKc3lQNWdPaDNfc1FCX2k1NjlzSkg0aTZ5QTNCX01vaWVScDltZlhzeVNNVkNXaXdFRFE1V2hFTEFoOHV6TEswMm02dVhGNmtpRWFYdVpNbkg?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Economy",
-      "headline": "India’s Expanding Regional Exports",
-      "date": "2026-12-15",
-      "source": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQZHBtTFRjakY0azI2djBRZFpTOHdXeXhNUXAtS2dIekgtMFpRM19wLUxMdklReEdxUlZnYXQ3ZFEwVy1mQU9xTGxJT3AxSmRMT1ZUTUt2bHNTYWZPSG93dEEzeWFWRDhXSkQwcHFaUFAxcEt6MXBsdEk4WGE1SWtacU5EWVNheVFsSFJWeDJYeDhHalhwNWliR0R6VzJkRGJ4NzNydU5zRU92WVN1ZlRzY1lwRGt1ZGJKS0RwWHNxcTIzWWFEekRaYUVCa254WkRmZ1cyb1Boc2dabkVVU2RCeFozdXZnUEhsY1B3MWxQVWJJOGFkOUtDQmVMdldqYlhhOFdpcGVMb0lGOVQ4WWRZUGNYdTZqWDMyVS1SZE1TNkVMQTVDYWR4N2wyeG5FTVNVNnYxMWh3MklHTHc3bEpvaE95bW8ySV9pM1o0ZE9QRE1iRHE3eUVYbGtBOENtUUpoZEpfTUxObm94UnNIb0pEejBTSG5zS29iZFo3NW1yV3BCOG82Z1pWSw?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Science",
-      "headline": "INSA endorses G20 Science Academies’ Joint Statement, reaffirming commitment to science-led solutions to global challenges",
-      "date": "2026-12-15",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11SExFclFVeExGY2hKMGxKSURrRVdnRVNqS3o5TURGTG16OThBUlFoLTF1aUNoTDRqNzB0WDN4SDU5bFo0b0ZBbG1SbGFZX0R6X2ZHdGNsQ2d5eWlLaTA4cHNMd2FqUmRDZUZJa01DRFVqZm9ZaGVFVm9ybHpHZw?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Railways",
-      "headline": "Six Vande Bharat Sleeper Services Record 112% Occupancy Till November 2026",
-      "date": "2026-12-14",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Ia2h5WE1DZ0RmeFh0c2xEaXloSGxYdUVZUTRPWkhMRGFFa0xyczFrdVBPakwzTnBhUlNQZEE3SnBFc2owTnVnLXktVFZiTlVaaC10MFBYQ0dJeFppMkR6NXlWanJWSS1nWnlJalNUUUJibmpkZE1NekZGbWQ?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Economy",
-      "headline": "The cumulative exports (merchandise & services) during April-November 2026-27 are estimated at US$ 645.07 Billion, as compared to US$ 559.69 Billion in April-November 2025-26, an estimated growth of 15.26%",
-      "date": "2026-12-14",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhWjV6Z0wwNjlLM3N0MmMwdUlJcE9YMHpaOUhaWWVLMmRHNkdEd1ZIeERQcmxKN3dfRlkycEh2b1RsVnNyOUZHY1RULXZPWEJtR0hoWWlfV28yT3d3Z21LQ1d6YWZ0bWlY?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "Science",
-      "headline": "BRIC-NCCS Hosts Curtain Raiser of IISF 2026 in Pune; Countdown Begins for India's Major Science Festival",
-      "date": "2026-12-14",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpbG1ISmZ0R3EyWGNVLUFPa1Ftc3RKWHlyYkE4X1dRYklDRnlfN3hvZzlFeld4ZTUxLTBRNjFRVmItdUc2cnNROTBoVWFHb1RYQURURHhQZDJfOVdKWnNYRWMzTzVOUmlU?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "National Affairs",
-      "headline": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
-      "date": "2026-12-14",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2NTN4V1JwXzdOYUh6Y0NUR1Q4MzhCeVU2ekFtYlAzNFpEbDl2d0JUWnNrNE5MdV91bUhxT1FxazhCZHZtbHB1WXJKMlc3b3VyS1Y1Q0dKYnFmbHI0ekRJS0V3QW1hTHFsdnBrRDJCc2lqM1M0Z21VTDFBVlA5QQ?oc=5",
-      "publisher": "Press Information Bureau",
-      "summary": "Source-linked headline. Open the original report to review the full facts."
-    },
-    {
-      "topic": "National Affairs",
-      "headline": "ADDRESS BY THE HON’BLE PRESIDENT OF INDIA SMT DROUPADI MURMU ON THE OCCASION OF CALL ON BY THE OFFICER TRAINEES OF INDIAN DEFE",
-      "date": "2026-12-14",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVcxeVVzVUNuLW5jcEpWRVJHdnFnWm1rb3Z3RjBnTWdqYlJWYUlEbXE5azRiUGI3cnlQR0FpNnVGb3FMY0xhbHhaMlpvWHc0RHRmMHdhR2d6WDZ0NGJGLUp2Rnh6N29rVXBjXzZ1Y2pOVkQ2NHBLcnR5V08xTklraEtCYXZ6dm0ybktVZjlITVRwQk92NGN0bmpJZVNRaEo3ZkFrNEhR?oc=5",
       "publisher": "Press Information Bureau",
       "summary": "Source-linked headline. Open the original report to review the full facts."
     }
@@ -1987,14 +1987,30 @@
   "headlineReadingQuestions": [
     {
       "id": "headline-2026-12-27-0",
-      "question": "Which news category best fits this headline? Ministry of Panchayati Raj & Department of Fisheries Jointly Celebrate India’s success in lifting nearly 50 Crore Citizens out of Poverty",
+      "question": "Which news category best fits this headline? Railways Keeps Kashmir Valley Connected Amid Heavy Snowfall",
       "options": [
-        "Government Schemes",
         "Railways",
+        "Government Schemes",
         "Economy",
         "Science"
       ],
       "answer": 0,
+      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-27",
+      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenc5TWs5WjB5ZWRyWlQyczQtZ2RGR0NfYUJNQWVSUWMySXJuYy1kblBxTDF4ZHF0bHdBS2xwRkI0ME5va1pFMTJtSWxWa0l1OWIzSW1TU245Zm9RZ0VsMjFCMTVZZVdkeFY1Rl8zQTBBeXZnMUw4NkJqbG54SGlzX0t3?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-27-1",
+      "question": "Which news category best fits this headline? Ministry of Panchayati Raj & Department of Fisheries Jointly Celebrate India’s success in lifting nearly 50 Crore Citizens out of Poverty",
+      "options": [
+        "Railways",
+        "Economy",
+        "Science",
+        "Government Schemes"
+      ],
+      "answer": 3,
       "explanation": "This headline is categorized as Government Schemes. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-27",
@@ -2002,15 +2018,31 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-27-1",
-      "question": "Which news category best fits this headline? Press Briefing on Achievements of Ministry of Science & Technology, Ministry of Earth Sciences and Office of Principal Scientific Adviser (PSA)",
+      "id": "headline-2026-12-27-2",
+      "question": "Which news category best fits this headline? Year-End Review 2026: Indian Council of Agricultural Research (ICAR), Department of Agricultural Research and Education (DARE)",
       "options": [
-        "Railways",
         "Government Schemes",
         "Economy",
-        "Science"
+        "Science",
+        "Railways"
       ],
-      "answer": 3,
+      "answer": 2,
+      "explanation": "This headline is categorized as Science. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-27",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hRzZOeWdCdHd4WXNGNDhlYVdmanFFSEVtdXBZSE9ta2p5ajllWGV1X2NLZUlsRGlRNWZyZVZueThJNFlWaGR3Q3JyZURPa3NCRDdrQWwyU2dLdjVpRFE3bjFKU0FQckx2?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-27-3",
+      "question": "Which news category best fits this headline? Press Briefing on Achievements of Ministry of Science & Technology, Ministry of Earth Sciences and Office of Principal Scientific Adviser (PSA)",
+      "options": [
+        "Economy",
+        "Science",
+        "Railways",
+        "Government Schemes"
+      ],
+      "answer": 1,
       "explanation": "This headline is categorized as Science. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-27",
@@ -2018,15 +2050,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-27-2",
+      "id": "headline-2026-12-27-4",
       "question": "Which news category best fits this headline? Year-End Review 2026: Ministry of New and Renewable Energy",
       "options": [
-        "Government Schemes",
-        "Economy",
         "National Affairs",
-        "Railways"
+        "Railways",
+        "Government Schemes",
+        "Economy"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-27",
@@ -2034,8 +2066,40 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-26-3",
+      "id": "headline-2026-12-26-5",
       "question": "Which news category best fits this headline? Indian Railways Initiates AI-based Stain Detection Pilot Project in Laundries at Pune, Jaipur & Jodhpur Divisions to Enhance Quality of Washed Linen",
+      "options": [
+        "Government Schemes",
+        "Economy",
+        "Science",
+        "Railways"
+      ],
+      "answer": 3,
+      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbFFBdUdpMUNaMVNreGxYSXRMYU8yZUFLRmtVSndOb19lR0laZlRabWxEbWt1YWh6Xy14cWFOc0ViRDN5dWpXVFdfc2FYNktOUjduRk9xVkljcnJkSE9pZVRtNzl6R2dlZ01DUVZWSnlPTXFmMGdQUjJ6alhZQm8?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-26-6",
+      "question": "Which news category best fits this headline? India's High-Speed Rail Future:Building a Standardised Path for Expansion",
+      "options": [
+        "Economy",
+        "Science",
+        "Railways",
+        "Government Schemes"
+      ],
+      "answer": 2,
+      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNEprWlVKLWhfWjlaMDRsNkdiZ09maFRyNjB4TFBfRFhVT2ZJd2tzNHJIWUNKSC01Vkc2aFdheHFzOEhNa3FraktyaGJLWDZTakZqby1LcG1YT05ydXdGeFF6d29ETTJvaWYxdkdKVnpRTDRYZzcxWEtDbw?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-26-7",
+      "question": "Which news category best fits this headline? Indian Railways’ Safety Push Brings Down Consequential Train Accidents to 31 in 2024–25 and 3 in 2025–26 from 1,711 in 2004–14: Ashwini Vaishnaw",
       "options": [
         "Science",
         "Railways",
@@ -2046,35 +2110,19 @@
       "explanation": "This headline is categorized as Railways. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-26",
-      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLbFFBdUdpMUNaMVNreGxYSXRMYU8yZUFLRmtVSndOb19lR0laZlRabWxEbWt1YWh6Xy14cWFOc0ViRDN5dWpXVFdfc2FYNktOUjduRk9xVkljcnJkSE9pZVRtNzl6R2dlZ01DUVZWSnlPTXFmMGdQUjJ6alhZQm8?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yX0dMQm5IbHFjSmdqcFZHcnNLNTZ1Q0dwWnFnLUs3LUZZbXJkbjBZT0hCOWQ1cFdINTJQNGViLVJRMkxwUjB0a1ZnVVZyNGY4cmVTY2NOUldpYXZ3YUVTdFY2ZlVERVpWaUk0?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-26-4",
-      "question": "Which news category best fits this headline? India's High-Speed Rail Future:Building a Standardised Path for Expansion",
-      "options": [
-        "Railways",
-        "Government Schemes",
-        "Economy",
-        "Science"
-      ],
-      "answer": 0,
-      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-26",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNEprWlVKLWhfWjlaMDRsNkdiZ09maFRyNjB4TFBfRFhVT2ZJd2tzNHJIWUNKSC01Vkc2aFdheHFzOEhNa3FraktyaGJLWDZTakZqby1LcG1YT05ydXdGeFF6d29ETTJvaWYxdkdKVnpRTDRYZzcxWEtDbw?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-26-5",
+      "id": "headline-2026-12-26-8",
       "question": "Which news category best fits this headline? India-France Space Cooperation Enters New Phase with Focus on Human Spaceflight, Start-ups and New Space Ecosystem: Dr. Jitendra Singh",
       "options": [
+        "Science",
         "Railways",
         "Government Schemes",
-        "Economy",
-        "Science"
+        "Economy"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "This headline is categorized as Science. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-26",
@@ -2082,8 +2130,24 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-26-6",
+      "id": "headline-2026-12-26-9",
       "question": "Which news category best fits this headline? President of India Presents Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) 2026 Today at Vigyan Bhawan",
+      "options": [
+        "Railways",
+        "Government Schemes",
+        "Economy",
+        "National Affairs"
+      ],
+      "answer": 3,
+      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4dHhMeGdadFo2TnFaMXU4WlN2M1NLLUVaOXdtMU9fOVQ3QzRUamt1djB2ZVVHcmtidkYtMjg0d3A1WTNnQndXSVBma1ozTlctUkVqcm9xN1Q4VDV6OGRua0Jnb1kyelpiYWI4cUlnTzMyZU5FWWs1OURCcw?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-26-10",
+      "question": "Which news category best fits this headline? PRESIDENT OF INDIA PRESENTS PRADHAN MANTRI RASHTRIYA BAL PURASKAR",
       "options": [
         "Government Schemes",
         "Economy",
@@ -2094,19 +2158,35 @@
       "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-26",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4dHhMeGdadFo2TnFaMXU4WlN2M1NLLUVaOXdtMU9fOVQ3QzRUamt1djB2ZVVHcmtidkYtMjg0d3A1WTNnQndXSVBma1ozTlctUkVqcm9xN1Q4VDV6OGRua0Jnb1kyelpiYWI4cUlnTzMyZU5FWWs1OURCcw?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04dHNTUEozLTRJMGExSWFQalpyREN4SjR5ZDdwUHROcFNBaDJjVzNOeEl1aFdKbmV4dXZ5Ym5Nc0VaSmhUZmc3WTdfRUNieEtFeEhwN0hzVXg3VElXeEFnNmoxTVdacUZT?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-25-7",
-      "question": "Which news category best fits this headline? PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitendra Singh during the launching of the third Vande Bharat train between Jammu and Srinagar",
+      "id": "headline-2026-12-26-11",
+      "question": "Which news category best fits this headline? Prime Minister Shri Narendra Modi addresses media ahead of the start of the Winter Session of Parliament",
       "options": [
-        "Science",
+        "Economy",
+        "National Affairs",
         "Railways",
-        "Government Schemes",
-        "Economy"
+        "Government Schemes"
       ],
       "answer": 1,
+      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-26",
+      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMXpLNi1rSHg3UkM1SGwxc2paUE8xTWxKZW1rVzRYT2h0T25VS1NsSEItVDMybmllSk41Ylh4UFROV2c2ZFl6b0k2WldqcFdXbkJ5UXZnZ1ppVC1GeG9paWpEdGVpeVFmaV9xLVNfQXU?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-25-12",
+      "question": "Which news category best fits this headline? PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitendra Singh during the launching of the third Vande Bharat train between Jammu and Srinagar",
+      "options": [
+        "Railways",
+        "Government Schemes",
+        "Economy",
+        "Science"
+      ],
+      "answer": 0,
       "explanation": "This headline is categorized as Railways. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-25",
@@ -2114,15 +2194,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-25-8",
+      "id": "headline-2026-12-25-13",
       "question": "Which news category best fits this headline? Indian Railways Announces Five New Reforms Under ‘Reform Express’; Cargo, Construction, and Passenger Convenience in Focus",
       "options": [
-        "Railways",
         "Government Schemes",
         "Economy",
-        "Science"
+        "Science",
+        "Railways"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "This headline is categorized as Railways. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-25",
@@ -2130,15 +2210,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-25-9",
+      "id": "headline-2026-12-25-14",
       "question": "Which news category best fits this headline? REVENUE OF PANCHAYATI RAJ INSTITUTIONS",
       "options": [
-        "Railways",
         "Economy",
         "Science",
-        "Government Schemes"
+        "Government Schemes",
+        "Railways"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "This headline is categorized as Government Schemes. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-25",
@@ -2146,15 +2226,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-25-10",
+      "id": "headline-2026-12-25-15",
       "question": "Which news category best fits this headline? Raksha Khadse Reviews Progress of National Sports University Campus and Interacts with Athletes in Imphal",
       "options": [
-        "Government Schemes",
         "Economy",
         "Awards & Sports",
-        "Railways"
+        "Railways",
+        "Government Schemes"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "This headline is categorized as Awards & Sports. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-25",
@@ -2162,24 +2242,8 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-11",
+      "id": "headline-2026-12-24-16",
       "question": "Which news category best fits this headline? Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
-      "options": [
-        "Science",
-        "Railways",
-        "Government Schemes",
-        "Economy"
-      ],
-      "answer": 1,
-      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fR1AzVUREWWtvOTlrdTBzaF9McjNrOUY1NUg4TzgtX09uUVB5bDRRb0Vra3g5c0FFMno1Z3FzTjM0LVZRUXREZXlGRW9vOG5TeFhkNmtFNVBtLWRiMTlWYnU5MEg0cnVP?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-24-12",
-      "question": "Which news category best fits this headline? Indian Railways Imposes ₹5.13 Crore Fine, Issues 54 Show-Cause Notices, Terminates 6 Contracts and Debars Defaulting Licensees for Food Quality and Hygiene Violations During the Last Three Years",
       "options": [
         "Railways",
         "Government Schemes",
@@ -2190,12 +2254,12 @@
       "explanation": "This headline is categorized as Railways. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeWtTaWJoc1NZUHJWdnBCVTFFeW14RG1RVHBXMTc1cVBzNTdpSHJqQlEzREdRYWJHMEFLbzVkN3FvS1B4d3ZnSmRPUTZQek9JdnN1VU5LWTdadm5YQ3BGcHpRZU1uLXVDTDNZS3p6dERXcU84X1NZMVJzd2syQndjS2JUQQ?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUHlaU1VGTkVJYUg2WjJ3c2VhR294RW5yM1k3Nk9LQ0lzWEpfZGwzTVljSmV3c0RHTEJqVzh1STJBbnNnMGEzZVg2SWZjc0ZFS2NNSHNzTllXdFNCODIzQjJfNnU4Y1JLejgxcUVsUWdxRXBDSS1YbkFvZw?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-13",
-      "question": "Which news category best fits this headline? Indian Railways Recently Completes Key Infrastructure Projects Spanning Over 1,900 km to Strengthen Rail Connectivity Across the Nation",
+      "id": "headline-2026-12-24-17",
+      "question": "Which news category best fits this headline? Indian Railways Imposes ₹5.13 Crore Fine, Issues 54 Show-Cause Notices, Terminates 6 Contracts and Debars Defaulting Licensees for Food Quality and Hygiene Violations During the Last Three Years",
       "options": [
         "Government Schemes",
         "Economy",
@@ -2206,19 +2270,35 @@
       "explanation": "This headline is categorized as Railways. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeWtTaWJoc1NZUHJWdnBCVTFFeW14RG1RVHBXMTc1cVBzNTdpSHJqQlEzREdRYWJHMEFLbzVkN3FvS1B4d3ZnSmRPUTZQek9JdnN1VU5LWTdadm5YQ3BGcHpRZU1uLXVDTDNZS3p6dERXcU84X1NZMVJzd2syQndjS2JUQQ?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-24-18",
+      "question": "Which news category best fits this headline? Indian Railways Recently Completes Key Infrastructure Projects Spanning Over 1,900 km to Strengthen Rail Connectivity Across the Nation",
+      "options": [
+        "Economy",
+        "Science",
+        "Railways",
+        "Government Schemes"
+      ],
+      "answer": 2,
+      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-24",
       "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01a2ZlaFk5MTFqdDJPOW0waWJVcWMzVGcxSzVLQWVVX1F6clctaV9fdWROTVM4SXVrTjFJd1lzUkoybkF4SnhBQXBXdmVmeGptaUxWbl9WZk5zbTVGX0E2SmZ2Q2RnOElfSVNJR012TVc?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-14",
+      "id": "headline-2026-12-24-19",
       "question": "Which news category best fits this headline? SEVA BHOJ YOJANA",
       "options": [
-        "Economy",
         "Science",
         "Government Schemes",
-        "Railways"
+        "Railways",
+        "Economy"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "This headline is categorized as Government Schemes. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
@@ -2226,23 +2306,7 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-15",
-      "question": "Which news category best fits this headline? Union Home Minister Shri Amit Shah Performs Bhoomi Poojan for Asia’s First Telecom Manufacturing Zone in Gwalior, Highlights India’s Digital Transformation as Broadband Connections Surge to 106 Crore and Data Costs Drop to ₹7 per GB",
-      "options": [
-        "Science",
-        "Economy",
-        "Railways",
-        "Government Schemes"
-      ],
-      "answer": 1,
-      "explanation": "This headline is categorized as Economy. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmRjNVcWVXVlRCOERqdFl5dGpnWEg1MHVRSFppNUtRVUxSUExnTWdBN2IxMzNFUGZreGdRbnJOUHNTNGRJdG1WT0l2eUg2RV9oTWNBOHNUWGQ0RzFIZm5UbGlyd0VpTG9z?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-24-16",
+      "id": "headline-2026-12-24-20",
       "question": "Which news category best fits this headline? PARLIAMENT QUESTION: PUBLIC-PRIVATE PARTNERSHIP IN NATIONAL SPACE ECOSYSTEM",
       "options": [
         "Science",
@@ -2258,31 +2322,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-17",
-      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR",
+      "id": "headline-2026-12-24-21",
+      "question": "Which news category best fits this headline? The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 entries found valid",
       "options": [
         "Railways",
         "Government Schemes",
         "Economy",
-        "Science"
+        "Awards & Sports"
       ],
       "answer": 3,
-      "explanation": "This headline is categorized as Science. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wUTNORC1kNWF4UWlDN3ZsX2tfMnFaOHRJN0dBQ25PQXlJRFFwMWtiNjMxT2lLaGNBYUpPWW9ldHFVSXFsUmN0MlZFXzVhTnpRM2l1UklMc1ZxLVF0Wk5zTFBldFFsVFBQazJJ?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-24-18",
-      "question": "Which news category best fits this headline? The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 entries found valid",
-      "options": [
-        "Government Schemes",
-        "Economy",
-        "Awards & Sports",
-        "Railways"
-      ],
-      "answer": 2,
       "explanation": "This headline is categorized as Awards & Sports. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
@@ -2290,15 +2338,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-19",
+      "id": "headline-2026-12-24-22",
       "question": "Which news category best fits this headline? Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana & Andhra Pradesh on BOT (Toll) mode with total Capital Cost of Rs.10,287.08 crore",
       "options": [
+        "Government Schemes",
         "Economy",
         "National Affairs",
-        "Railways",
-        "Government Schemes"
+        "Railways"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
@@ -2306,8 +2354,24 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-20",
+      "id": "headline-2026-12-24-23",
       "question": "Which news category best fits this headline? PRESIDENT OF INDIA’S GREETINGS ON THE EVE OF CHRISTMAS",
+      "options": [
+        "Economy",
+        "National Affairs",
+        "Railways",
+        "Government Schemes"
+      ],
+      "answer": 1,
+      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-24",
+      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Hdzk5ZnVuSUxsTnBDLV9XX05qR1JuMm1WZFNOUW85RmdzYkYtc2FHbmNFcUhMS2x2MWlDSVNVUHRqbFhocnM4d3dIeFlwME1vZnFuLUs0QnFvdERNRW44UDc0ZkhQMmgxVERKd1NDcm01RUFNUEtsS2hPV1A?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-24-24",
+      "question": "Which news category best fits this headline? Cabinet briefing",
       "options": [
         "National Affairs",
         "Railways",
@@ -2318,35 +2382,51 @@
       "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85QWFiTlhwZ28yT2NJeHI2NEtSVDVGVzlGX3VKVlRkOEhRb0E3YV90ajZ6UjhkRy1vUWEtMlFYSFFpakVfeTZoMnR0cW1UeWtHYVhMT3VpM0tsM0RiSnNWci03VVYtTnJjaXJaWC0wWmktWUNxdDRoZ2xPRHU?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-24-21",
-      "question": "Which news category best fits this headline? Cabinet briefing",
-      "options": [
-        "Railways",
-        "Government Schemes",
-        "Economy",
-        "National Affairs"
-      ],
-      "answer": 3,
-      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-24",
       "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTE5vdnRraFliblpEZ1dGM0lKLUxEYS1yMFROV0tpSm5DSzN1M1ZRU3NacndSeHRCbzJUcVBpMkdRamRCVmwtQjZYYUNSLVZSVF81OWM2SjY3a0N1YXJ4a2ZNellxNThadXdXUHBJUHFnM20wQ3lSVmVjblpid2lfRVRZUlpoUWdxWDhCdVkydWpuUFY3dnJwelVOdmNpN0hKbkFwMDhn?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-22",
-      "question": "Which news category best fits this headline? Dr Mansukh Mandaviya felicitates CWG 2026 bronze medal-winner powerlifter Jhandu Kumar",
+      "id": "headline-2026-12-24-25",
+      "question": "Which news category best fits this headline? Union Home Minister Shri Amit Shah Performs Bhoomi Poojan for Asia’s First Telecom Manufacturing Zone in Gwalior, Highlights India’s Digital Transformation as Broadband Connections Surge to 106 Crore and Data Costs Drop to ₹7 per GB",
+      "options": [
+        "Railways",
+        "Government Schemes",
+        "Science",
+        "Economy"
+      ],
+      "answer": 3,
+      "explanation": "This headline is categorized as Economy. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-24",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmRjNVcWVXVlRCOERqdFl5dGpnWEg1MHVRSFppNUtRVUxSUExnTWdBN2IxMzNFUGZreGdRbnJOUHNTNGRJdG1WT0l2eUg2RV9oTWNBOHNUWGQ0RzFIZm5UbGlyd0VpTG9z?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-24-26",
+      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR",
       "options": [
         "Government Schemes",
         "Economy",
-        "Awards & Sports",
+        "Science",
         "Railways"
       ],
       "answer": 2,
+      "explanation": "This headline is categorized as Science. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-24",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wUTNORC1kNWF4UWlDN3ZsX2tfMnFaOHRJN0dBQ25PQXlJRFFwMWtiNjMxT2lLaGNBYUpPWW9ldHFVSXFsUmN0MlZFXzVhTnpRM2l1UklMc1ZxLVF0Wk5zTFBldFFsVFBQazJJ?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-24-27",
+      "question": "Which news category best fits this headline? Dr Mansukh Mandaviya felicitates CWG 2026 bronze medal-winner powerlifter Jhandu Kumar",
+      "options": [
+        "Economy",
+        "Awards & Sports",
+        "Railways",
+        "Government Schemes"
+      ],
+      "answer": 1,
       "explanation": "This headline is categorized as Awards & Sports. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
@@ -2354,15 +2434,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-23",
+      "id": "headline-2026-12-24-28",
       "question": "Which news category best fits this headline? Online Nominations Open for Tenzing Norgay National Adventure Award 2025",
       "options": [
-        "Economy",
         "Awards & Sports",
         "Railways",
-        "Government Schemes"
+        "Government Schemes",
+        "Economy"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "This headline is categorized as Awards & Sports. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
@@ -2370,15 +2450,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-24-24",
+      "id": "headline-2026-12-24-29",
       "question": "Which news category best fits this headline? CSIR-NIIST Ranks Second Among India's R&D Laboratories in NITI Aayog–FAST India Institutional Research Translation Score Assessment",
       "options": [
-        "Science",
         "Railways",
         "Government Schemes",
-        "Economy"
+        "Economy",
+        "Science"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "This headline is categorized as Science. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-24",
@@ -2386,40 +2466,24 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-25",
-      "question": "Which news category best fits this headline? Year-End Review 2026 of the Ministry of Commerce and Industry, the Department of Commerce",
+      "id": "headline-2026-12-23-30",
+      "question": "Which news category best fits this headline? Chief Labour Commissioner (Central) engages with Railway Board to strengthen implementation of Labour Codes and enhance stakeholder consultation",
       "options": [
-        "Railways",
-        "Government Schemes",
-        "Science",
-        "Economy"
-      ],
-      "answer": 3,
-      "explanation": "This headline is categorized as Economy. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zNGliUnJqR2tZeG90SkF6dHduc2hjVHJ0VlBEMUQ0T0p2dWxkVThmLXpxdlBwbHVqQl9rdWotWDVnbmVfYUpTZW96c2hVOEtiWWwyalVLYXdOYmVZWXZQcktpZnVfWVAyZHVqbnFEcGlKQ19QdkVyZFB2aw?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-26",
-      "question": "Which news category best fits this headline? DRI uncovers major export refund fraud at Mundra Port",
-      "options": [
-        "Government Schemes",
-        "Science",
         "Economy",
-        "Railways"
+        "Science",
+        "Railways",
+        "Government Schemes"
       ],
       "answer": 2,
-      "explanation": "This headline is categorized as Economy. Check the linked report for details.",
+      "explanation": "This headline is categorized as Railways. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LbG5zbTRiLTJsLVRFeW1jaXRUYXVMZTluMldUOEk1VTdhdUpnMnlyNFBSYzFkYll3M1RXWk5rSTEyTVJqekNkUFk0X3VGZGJWSHdqb3dEdXR6Vl9tdHVsei1LMTBJamVO?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5U3FCaHJfLTBodnFKajJFSno0VlhBM0xaTmdNX3JaTy1SZ19zYjBBNlhwaGlLOVprUjRFX3NQVkZGMmJzTklzOEdJdnh3a3Z5UDd2ckJtc3liWVQ5d2xRTFhUM19Ga0JTWUZOMEdKeUJXV1JiQTRGTmhOaHZiUQ?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-27",
-      "question": "Which news category best fits this headline? Union Home Minister Shri Amit Shah to Grace Bhoomipoojan Ceremony of Asia’s First Telecom Manufacturing Zone in Gwalior on 24 December 2026",
+      "id": "headline-2026-12-23-31",
+      "question": "Which news category best fits this headline? Year-End Review 2026 of the Ministry of Commerce and Industry, the Department of Commerce",
       "options": [
         "Science",
         "Economy",
@@ -2430,28 +2494,28 @@
       "explanation": "This headline is categorized as Economy. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PYWVqblR0WUlqVGlYcW9EU2gwVW1USFhzZ19vYnZuOEpndF85aU9tSU1BaWVfSkJ5c0FaMUpfY3NRQXh2MUloNlZOUWk4UXpveDBsNXpKMmxJLUl1ZEJZWGdUbDdNc0pFXzBkeUpJeHg2VHZIdUtnVUVn?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zNGliUnJqR2tZeG90SkF6dHduc2hjVHJ0VlBEMUQ0T0p2dWxkVThmLXpxdlBwbHVqQl9rdWotWDVnbmVfYUpTZW96c2hVOEtiWWwyalVLYXdOYmVZWXZQcktpZnVfWVAyZHVqbnFEcGlKQ19QdkVyZFB2aw?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-28",
-      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: INDIA’S SATELLITE SUPPLY CHAIN",
+      "id": "headline-2026-12-23-32",
+      "question": "Which news category best fits this headline? DRI uncovers major export refund fraud at Mundra Port",
       "options": [
-        "Science",
+        "Economy",
         "Railways",
         "Government Schemes",
-        "Economy"
+        "Science"
       ],
       "answer": 0,
-      "explanation": "This headline is categorized as Science. Check the linked report for details.",
+      "explanation": "This headline is categorized as Economy. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtcWxENVdlRXZBSjItcDgyYWwyWDlnRDZ4TnRhdE5aYXVkYjdzTjFoZmxPYl9PZXFYekxXbVlGZXJpc251b1hIQll2NXNWTFdFTWEwNDNkLWtTOUE0a0hZNUxHNHEwZmdvenk5NWk5QlMweERsUnhsczR0X1A?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LbG5zbTRiLTJsLVRFeW1jaXRUYXVMZTluMldUOEk1VTdhdUpnMnlyNFBSYzFkYll3M1RXWk5rSTEyTVJqekNkUFk0X3VGZGJWSHdqb3dEdXR6Vl9tdHVsei1LMTBJamVO?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-29",
-      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: EARTH OBSERVATION SATELLITE-05",
+      "id": "headline-2026-12-23-33",
+      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: EXPANSION OF INDIGENOUS NUCLEAR ENERGY PROJECTS",
       "options": [
         "Railways",
         "Government Schemes",
@@ -2462,12 +2526,12 @@
       "explanation": "This headline is categorized as Science. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ja0xzMGpFMTJYd2NTaWZLTVd3SW1lc1ZlNUlEenQtNU5mdElkNlZwVDhoZkgtelBidEtpQnllV0JGLXFLRDZSOE9JbWVzalBsMW9wLXlLbnh0bE44bjU3VFc2MW9UalJxYzNJdUkzbzUwVXRTSlZMbFJGQlg?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQWtCTDl2TnFrZkNieEVMa2RrT0doVlowNEsxZlFUTkFyVnFXaS0tNEVob1dXeFgyRmhBeTk2VlNLMVhNNkFyOHpOTkd0OXA3ZmRMRnplTG5FQ0x5VHBBNVBfd0lZUFpV?oc=5",
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-30",
-      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: SATELLITE DATA SHARING",
+      "id": "headline-2026-12-23-34",
+      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: EARTH OBSERVATION SATELLITE-05",
       "options": [
         "Government Schemes",
         "Economy",
@@ -2475,6 +2539,38 @@
         "Railways"
       ],
       "answer": 2,
+      "explanation": "This headline is categorized as Science. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-23",
+      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ja0xzMGpFMTJYd2NTaWZLTVd3SW1lc1ZlNUlEenQtNU5mdElkNlZwVDhoZkgtelBidEtpQnllV0JGLXFLRDZSOE9JbWVzalBsMW9wLXlLbnh0bE44bjU3VFc2MW9UalJxYzNJdUkzbzUwVXRTSlZMbFJGQlg?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-23-35",
+      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: INDIA’S SATELLITE SUPPLY CHAIN",
+      "options": [
+        "Economy",
+        "Science",
+        "Railways",
+        "Government Schemes"
+      ],
+      "answer": 1,
+      "explanation": "This headline is categorized as Science. Check the linked report for details.",
+      "topic": "News Reading Practice",
+      "date": "2026-12-23",
+      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtcWxENVdlRXZBSjItcDgyYWwyWDlnRDZ4TnRhdE5aYXVkYjdzTjFoZmxPYl9PZXFYekxXbVlGZXJpc251b1hIQll2NXNWTFdFTWEwNDNkLWtTOUE0a0hZNUxHNHEwZmdvenk5NWk5QlMweERsUnhsczR0X1A?oc=5",
+      "kind": "headline-classification"
+    },
+    {
+      "id": "headline-2026-12-23-36",
+      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: SATELLITE DATA SHARING",
+      "options": [
+        "Science",
+        "Railways",
+        "Government Schemes",
+        "Economy"
+      ],
+      "answer": 0,
       "explanation": "This headline is categorized as Science. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
@@ -2482,15 +2578,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-31",
+      "id": "headline-2026-12-23-37",
       "question": "Which news category best fits this headline? PARLIAMENT QUESTION: SUBSIDISED ACCESS TO ISRO INFRASTRUCTURE",
       "options": [
-        "Economy",
-        "Science",
         "Railways",
-        "Government Schemes"
+        "Government Schemes",
+        "Economy",
+        "Science"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "This headline is categorized as Science. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
@@ -2498,15 +2594,15 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-32",
+      "id": "headline-2026-12-23-38",
       "question": "Which news category best fits this headline? Secretary-General of Muslim World League meets Vice-President of India",
       "options": [
-        "National Affairs",
-        "Railways",
         "Government Schemes",
-        "Economy"
+        "Economy",
+        "National Affairs",
+        "Railways"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
@@ -2514,121 +2610,24 @@
       "kind": "headline-classification"
     },
     {
-      "id": "headline-2026-12-23-33",
-      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: SURVEY OF INDIA’S NATIONAL GEO PLATFORM",
-      "options": [
-        "Railways",
-        "Government Schemes",
-        "Economy",
-        "National Affairs"
-      ],
-      "answer": 3,
-      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMQTFVQk0taG8tLVZILXdiWF84WmVoTUhvLUJtVXBfRV9NTzhOOGhLWVk4b3U4c3VBeUtyYnBFdW5rZ1diamgzakRUcThORmJsTVBQZ3JpVEE5RXBTVVRlWWRYN0h6X0VQU0RzRWdtbEY?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-34",
+      "id": "headline-2026-12-23-39",
       "question": "Which news category best fits this headline? LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO FORMER PRIME MINISTER CHAUDHARY CHARAN SINGH",
       "options": [
-        "Government Schemes",
         "Economy",
         "National Affairs",
-        "Railways"
+        "Railways",
+        "Government Schemes"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
       "topic": "News Reading Practice",
       "date": "2026-12-23",
       "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55YVpSVGxxRlp0MnY0dkpHQmxVMnl5MDFNa2pfQ01sVFd5M2h5NlN4WllSWkh4Z3JIbEpaYmwzS2s0bXVDRk9BaGdXck4zUDVGQzBFYWphdFN5N2VDMy11ZW53cS1LWTIyekM0ZWp3ejJkRnQ0d1k4ODdR?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-35",
-      "question": "Which news category best fits this headline? Government Strengthens Measures to Prevent Caste-Based Discrimination Against SC/ST Students in Higher Educational Institutions",
-      "options": [
-        "Economy",
-        "National Affairs",
-        "Railways",
-        "Government Schemes"
-      ],
-      "answer": 1,
-      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zU01YMkdRWUpIM2V1Sk9PRE5aYzZXX1FzVDVUdXJEVF8tN1lTeGJQX01XSUF1U0FXN1l4bkZDVlp6QzFwdnY4enNLa3FVRFhyakpobDY0Q1MxUXhhZ2tZS3VxTFJGdWtxVjNTQWFSX01hSGRVbXhhUDNyZw?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-36",
-      "question": "Which news category best fits this headline? Prime Minister shares a Sanskrit Subhashitam, highlighting that true victory comes from using resources wisely and responsibly",
-      "options": [
-        "National Affairs",
-        "Railways",
-        "Government Schemes",
-        "Economy"
-      ],
-      "answer": 0,
-      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pcUpVMFpGeVFjUktQVlRHTExEdXBZMTFZRlFOeUdZWEx6bHBpTG1rd2dpMm9hZUhhOEFYTGNGUzBkNXBUVERiTlB2bUJlSWQtZHpkMmVWb3VhbWE2TEFnUEh0ZkJGcHVrZEtGZEJOM2hHYU45c2lTNVN0U3gtUQ?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-37",
-      "question": "Which news category best fits this headline? Government Informs Parliament about Regulatory Safeguards to Curb Fake News, Misinformation and Unlawful Content",
-      "options": [
-        "Railways",
-        "Government Schemes",
-        "Economy",
-        "National Affairs"
-      ],
-      "answer": 3,
-      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44QWhIYkttczhJSmNwSkNMRldla0hIVXduU0Rya3hiWS1reXZFT01aTHctNGEwR2VFenViUmZTVURSODlzVGpSWHFNcGdXWnhiblJ4U01CamlrQVRYaE5NT2hNNjlqc2JYLV9DZ0JGa0wwTkRXT2RXOTBBcw?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-38",
-      "question": "Which news category best fits this headline? PARLIAMENT QUESTION: Circular Economy Framework and Extended Producer Responsibility",
-      "options": [
-        "Government Schemes",
-        "Science",
-        "Economy",
-        "Railways"
-      ],
-      "answer": 2,
-      "explanation": "This headline is categorized as Economy. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54UDJJT2lLcWFxVF95eGt1emtiZEIwa3RIY3gxUXhLUjdIVG9ReVpVelVvMDRWOVNXOC0xQnZQb0pUUFBtMF9pY241Mm9qMWNuYU8ycjluemFCUlY0djM4MXBxeUpiOFhHZlhmcFVaYWE?oc=5",
-      "kind": "headline-classification"
-    },
-    {
-      "id": "headline-2026-12-23-39",
-      "question": "Which news category best fits this headline? PRESIDENT OF INDIA GRACES the Dhwaj Stambh Pujan, Dhawaja Pujan and Dhwajarohan ceremony of Simhastha Maha Kumbh at Nashik",
-      "options": [
-        "Economy",
-        "National Affairs",
-        "Railways",
-        "Government Schemes"
-      ],
-      "answer": 1,
-      "explanation": "This headline is categorized as National Affairs. Check the linked report for details.",
-      "topic": "News Reading Practice",
-      "date": "2026-12-23",
-      "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GUlRJSlR4VUNPamlkQ3JtdHh0ZHVxSlU3bFBnZ2hNZ3pfVWdubEZfS083VDNHeURFVFpfU256VEZGekpRdkhVRWFIN0JLNUY2QTJvOVljdGhkbmZTSFlQczNkNUk1bWRvbERlZm9EVVY?oc=5",
       "kind": "headline-classification"
     }
   ],
   "dailyQuestionDate": "2026-12-27",
   "dailyQuestionCount": 60,
   "kind": "headline-feed",
-  "disclaimer": "News headlines require source verification. The quiz field currently supplies original Maths and Reasoning daily practice; these are not verified RRB PYQs or current-affairs facts.",
-  "dailyQuestionLabel": "60 original daily Maths and Reasoning MCQs — not verified PYQs"
+  "disclaimer": "News headlines require source verification. The quiz field currently supplies original Maths and Reasoning daily practice; these are not verified RRB PYQs or current-affairs facts."
 }
